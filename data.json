@@ -1,13 +1,31 @@
 {
   "status": "ok",
   "error": "",
-  "lastChecked": "2026/12/04 00:40",
-  "retail": 7749,
-  "buy": 7326,
-  "retailDiff": 121,
-  "buyDiff": 121,
-  "publishedAt": "2026/12/03 09:30",
+  "lastChecked": "2026/12/07 00:40",
+  "retail": 8137,
+  "buy": 7715,
+  "retailDiff": 29,
+  "buyDiff": 156,
+  "publishedAt": "2026/12/07 09:30",
   "history": [
+    {
+      "date": "2026/12/07",
+      "retail": 8137,
+      "buy": 7715,
+      "buyEstimated": false
+    },
+    {
+      "date": "2026/12/05",
+      "retail": 8108,
+      "buy": 7686,
+      "buyEstimated": true
+    },
+    {
+      "date": "2026/12/04",
+      "retail": 7950,
+      "buy": 7528,
+      "buyEstimated": true
+    },
     {
       "date": "2026/12/03",
       "retail": 7749,
@@ -53,13 +71,13 @@
     {
       "date": "2026/11/24",
       "retail": 7704,
-      "buy": 7281,
+      "buy": 7282,
       "buyEstimated": true
     },
     {
       "date": "2026/11/20",
       "retail": 7827,
-      "buy": 7404,
+      "buy": 7405,
       "buyEstimated": true
     },
     {
@@ -143,37 +161,37 @@
     {
       "date": "2026/10/30",
       "retail": 8496,
-      "buy": 8073,
+      "buy": 8074,
       "buyEstimated": true
     },
     {
       "date": "2026/10/29",
       "retail": 8790,
-      "buy": 8367,
+      "buy": 8368,
       "buyEstimated": true
     },
     {
       "date": "2026/10/28",
       "retail": 8830,
-      "buy": 8407,
+      "buy": 8408,
       "buyEstimated": true
     },
     {
       "date": "2026/10/27",
       "retail": 8779,
-      "buy": 8356,
+      "buy": 8357,
       "buyEstimated": true
     },
     {
       "date": "2026/10/26",
       "retail": 8850,
-      "buy": 8427,
+      "buy": 8428,
       "buyEstimated": true
     },
     {
       "date": "2026/10/23",
       "retail": 8864,
-      "buy": 8441,
+      "buy": 8442,
       "buyEstimated": true
     },
     {
@@ -348,24 +366,6 @@
       "date": "2026/09/08",
       "retail": 10212,
       "buy": 9789,
-      "buyEstimated": false
-    },
-    {
-      "date": "2026/09/07",
-      "retail": 10171,
-      "buy": 9749,
-      "buyEstimated": false
-    },
-    {
-      "date": "2026/09/04",
-      "retail": 10210,
-      "buy": 9787,
-      "buyEstimated": false
-    },
-    {
-      "date": "2026/09/03",
-      "retail": 10115,
-      "buy": 9693,
       "buyEstimated": false
     }
   ]
