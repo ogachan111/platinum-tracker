@@ -1,13 +1,19 @@
 {
   "status": "ok",
   "error": "",
-  "lastChecked": "2026/12/10 00:40",
-  "retail": 8090,
-  "buy": 7667,
-  "retailDiff": 200,
-  "buyDiff": 200,
-  "publishedAt": "2026/12/10 09:30",
+  "lastChecked": "2026/12/11 00:40",
+  "retail": 7623,
+  "buy": 7200,
+  "retailDiff": -467,
+  "buyDiff": -467,
+  "publishedAt": "2026/12/11 09:30",
   "history": [
+    {
+      "date": "2026/12/11",
+      "retail": 7623,
+      "buy": 7200,
+      "buyEstimated": false
+    },
     {
       "date": "2026/12/10",
       "retail": 8090,
@@ -360,12 +366,6 @@
       "date": "2026/09/14",
       "retail": 9922,
       "buy": 9499,
-      "buyEstimated": false
-    },
-    {
-      "date": "2026/09/11",
-      "retail": 9935,
-      "buy": 9512,
       "buyEstimated": false
     }
   ]
